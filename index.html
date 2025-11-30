@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#667eea">
+    <meta name="description" content="EasyShopping - Your smart shopping list with location reminders">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="EasyShopping">
+    <title>EasyShopping</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🛒 EasyShopping</h1>
+        </div>
+
+        <div class="location-section">
+            <div class="location-row">
+                <span class="location-text">📍 Store Reminders</span>
+                <label class="switch">
+                    <input type="checkbox" id="locationToggle">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <button class="manage-stores-btn" id="manageStoresBtn">
+                Manage Stores (<span id="storeCount">0</span>)
+            </button>
+        </div>
+
+        <div class="input-section">
+            <input type="text" id="itemInput" placeholder="Add an item...">
+            <button id="addBtn">Add</button>
+        </div>
+
+        <ul id="shoppingList"></ul>
+    </div>
+
+    <!-- Store Modal -->
+    <div id="storeModal" class="modal">
+        <div class="modal-content">
+            <h2>My Stores</h2>
+            <div class="add-store-section">
+                <input type="text" id="storeNameInput" placeholder="Store name (e.g., Walmart)">
+                <button id="addStoreBtn">Add Current Location</button>
+            </div>
+            <div id="storeList" class="store-list"></div>
+            <button class="close-btn" id="closeModalBtn">Close</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
